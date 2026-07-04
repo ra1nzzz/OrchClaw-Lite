@@ -1,0 +1,34 @@
+{
+  "name": "orchclaw-lite",
+  "version": "0.1.0",
+  "description": "OrchClaw Lite — zero-dependency demo of project-level multi-agent collaboration.",
+  "private": false,
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ra1nzzz/OrchClaw-Lite.git"
+  },
+  "homepage": "https://github.com/ra1nzzz/OrchClaw-Lite#readme",
+  "bugs": {
+    "url": "https://github.com/ra1nzzz/OrchClaw-Lite/issues"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "smoke": "node scripts/server-smoke.js",
+    "verify": "node scripts/verify-release-gate.js",
+    "release-gate": "npm test && npm run smoke && npm run verify"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "multi-agent",
+    "orchestration",
+    "agent-hub",
+    "orchclaw",
+    "open-source"
+  ]
+}
